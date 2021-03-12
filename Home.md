@@ -7,7 +7,7 @@
 * [Background](https://github.com/Johnson070/MiBand-5-watchface-editor/wiki/Background-form)
 * [Time](https://github.com/Johnson070/MiBand-5-watchface-editor/wiki/Time-form)
 * [Activity](https://github.com/Johnson070/MiBand-5-watchface-editor/wiki/Activity-form)
-* Date
+* [Date](https://github.com/Johnson070/MiBand-5-watchface-editor/wiki/Date-form)
 * Weather
 * Steps Progress
 * Status
