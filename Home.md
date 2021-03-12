@@ -5,7 +5,7 @@
 * Main form
 
 * [Background](https://github.com/Johnson070/MiBand-5-watchface-editor/wiki/Background-form)
-* Time
+* [Time](https://github.com/Johnson070/MiBand-5-watchface-editor/wiki/Time-form)
 * Activity
 * Date
 * Weather
